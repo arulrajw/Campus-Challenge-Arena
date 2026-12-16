@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10122b">
+  <title>Campus Challenge Arena — Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="landing">
+        <span class="brand-mark">✦</span><span><b>Campus</b><small>CHALLENGE ARENA</small></span>
+      </a>
+      <div class="profile-mini" id="sidebarProfile">
+        <div class="avatar avatar-purple" id="sidebarAvatar">AD</div>
+        <div><strong id="sidebarName">Administrator</strong><small id="sidebarRole">Faculty Admin</small></div>
+        <span class="online-dot"></span>
+      </div>
+
+      <div class="nav-label admin-label">ADMIN MANAGEMENT</div>
+      <nav class="nav-menu" id="adminNav">
+        <button class="nav-item" data-page="admin"><span>▦</span> Admin Dashboard</button>
+        <button class="nav-item" data-page="admin-competitions"><span>🏆</span> Competitions</button>
+        <button class="nav-item" data-page="admin-challenges"><span>🧩</span> Challenges</button>
+        <button class="nav-item" data-page="students"><span>♙</span> Students Directory</button>
+        <button class="nav-item" data-page="reports"><span>▥</span> Reports & Analytics</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-action="logout"><span>⇥</span> Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="crumbs"><span>Arena</span><b>/</b><strong id="pageCrumb">Home</strong></div>
+        
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="globalSearch" placeholder="Search competitions, challenges..." aria-label="Search"><kbd>⌘ K</kbd></label>
+          <button class="icon-btn notification-btn" id="notificationsBtn" aria-label="Notifications">♧<i></i></button>
+          <button class="user-button" data-page="profile">
+            <span class="avatar avatar-orange" id="topAvatar">AD</span>
+            <span><strong id="topName">Administrator</strong><small id="topRole">Faculty Admin</small></span>
+            <span>⌄</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="content" id="pageContent">
+        <!-- Dynamic content injected by app.js -->
+      </div>
+      <footer class="footer">
+        <span>© 2026 Campus Challenge Arena — Compete. Code. Conquer.</span>
+        <span>Made with <b>♥</b> for collegiate coders & faculty</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">ARENA ACTION</p>
+          <h2 id="modalTitle">Quick action</h2>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close modal">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="js/app.js?v=20261020_04"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10122b">
+  <title>Campus Challenge Arena — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="landing">
+        <span class="brand-mark">✦</span><span><b>Campus</b><small>CHALLENGE ARENA</small></span>
+      </a>
+      <div class="profile-mini" id="sidebarProfile">
+        <div class="avatar avatar-purple" id="sidebarAvatar">GS</div>
+        <div><strong id="sidebarName">Guest Student</strong><small id="sidebarRole">Student account</small></div>
+        <span class="online-dot"></span>
+      </div>
+
+      <div class="nav-label">STUDENT WORKSPACE</div>
+      <nav class="nav-menu" id="studentNav">
+        <button class="nav-item" data-page="dashboard"><span>◫</span> Dashboard</button>
+        <button class="nav-item" data-page="competitions"><span>🏆</span> Competitions</button>
+        <button class="nav-item" data-page="challenges"><span>⚡</span> Challenges </button>
+        <button class="nav-item" data-page="leaderboard"><span>♛</span> Leaderboard</button>
+        <button class="nav-item" data-page="results"><span>📊</span> Results</button>
+        <button class="nav-item" data-page="profile"><span>👤</span> Profile</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-action="logout"><span>⇥</span> Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div class="crumbs"><span>Arena</span><b>/</b><strong id="pageCrumb">Home</strong></div>
+        
+        <div class="top-actions">
+          <label class="global-search"><span>⌕</span><input id="globalSearch" placeholder="Search tests, competitions, challenges..." aria-label="Search"><kbd>⌘ K</kbd></label>
+          <button class="icon-btn notification-btn" id="notificationsBtn" aria-label="Notifications">♧<i></i></button>
+          <button class="user-button" data-page="profile">
+            <span class="avatar avatar-orange" id="topAvatar">GS</span>
+            <span><strong id="topName">Guest Student</strong><small id="topRole">Student</small></span>
+            <span>⌄</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="content" id="pageContent">
+        <!-- Dynamic content injected by app.js -->
+      </div>
+      <footer class="footer">
+        <span>© 2026 Campus Challenge Arena — Compete. Code. Conquer.</span>
+        <span>Collegiate examination & coding arena</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Dedicated Full-Screen Examination Shell -->
+  <div id="examShell" class="exam-fullscreen-shell" role="region" aria-label="Examination Interface">
+    <!-- Injected dynamically by renderExamInterface() -->
+  </div>
+
+  <!-- Security Violation Alert Overlay -->
+  <div id="securityWarningOverlay" class="security-warning-overlay" aria-modal="true" role="dialog">
+    <div class="security-warning-box">
+      <div class="security-warning-icon">⚠</div>
+      <h3 id="securityWarningTitle">Exam Security Notice</h3>
+      <p id="securityWarningMsg">You have navigated away from the examination window or exited full-screen mode.</p>
+      <div class="security-violation-tag" id="securityViolationCount">Violation: 1 warning recorded</div>
+      <div>
+        <button class="btn btn-primary btn-large" id="reenterFullscreenBtn" style="width:100%">Return to Full Screen Exam ↗</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="modalEyebrow">ARENA ACTION</p>
+          <h2 id="modalTitle">Quick action</h2>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close modal">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="js/app.js?v=20261020_04"></script>
+</body>
+</html>
+
+

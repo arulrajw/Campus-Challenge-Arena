@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10122b">
+  <title>Campus Challenge Arena — Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="public-shell">
+    <header class="public-navbar">
+      <div class="public-navbar-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">✦</span><span><b>Campus</b><small>CHALLENGE ARENA</small></span>
+        </a>
+        <nav class="public-nav-links">
+          <a href="#capabilities" class="public-nav-link">Capabilities</a>
+          <a href="#competitions" class="public-nav-link">Competitions</a>
+          <a href="#how-it-works" class="public-nav-link">How It Works</a>
+        </nav>
+        <div class="public-nav-actions">
+          <a class="btn btn-soft btn-small" href="student.html">🎓 Student Portal</a>
+          <a class="btn btn-soft btn-small" href="admin.html">🛡️ Admin Portal</a>
+          <a class="btn btn-primary btn-small" href="login.html">🔑 Sign In / Register</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="public-main">
+      <div class="public-content" id="pageContent">
+        <!-- Dynamic content injected by app.js -->
+      </div>
+      <footer class="public-footer">
+        <div class="public-footer-inner">
+          <div class="footer-brand-col">
+            <a class="brand" href="index.html" style="padding:0;margin-bottom:12px">
+              <span class="brand-mark">✦</span><span><b>Campus</b><small>CHALLENGE ARENA</small></span>
+            </a>
+            <p>The collegiate arena for algorithmic competitions, hackathons, and certified software engineering milestones.</p>
+          </div>
+          <div class="footer-links-col">
+            <strong>Arena Portals</strong>
+            <a href="student.html">Student Workspace</a>
+            <a href="admin.html">Faculty Admin Command</a>
+            <a href="login.html">Sign In / Register</a>
+          </div>
+          <div class="footer-links-col">
+            <strong>Explore</strong>
+            <a href="#capabilities">Arena Capabilities</a>
+            <a href="#competitions">Live Competitions</a>
+            <a href="#how-it-works">How It Works</a>
+          </div>
+        </div>
+        <div class="footer-bottom-bar">
+          <span>© 2026 Campus Challenge Arena — Compete. Code. Conquer.</span>
+          <span>Crafted with ♥ for collegiate coders & faculty mentors</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">ARENA ACTION</p>
+          <h2 id="modalTitle">Quick action</h2>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close modal">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="js/app.js?v=20261020_04"></script>
+</body>
+</html>
+
+

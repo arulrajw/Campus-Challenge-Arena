@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10122b">
+  <title>Campus Challenge Arena — Auth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="public-shell auth-shell">
+    <header class="public-navbar">
+      <div class="public-navbar-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">✦</span><span><b>Campus</b><small>CHALLENGE ARENA</small></span>
+        </a>
+        <div class="public-nav-actions">
+          <a class="btn btn-outline btn-small" href="index.html">← Back to Arena Home</a>
+          <a class="btn btn-soft btn-small" href="student.html">🎓 Student Demo</a>
+          <a class="btn btn-soft btn-small" href="admin.html">🛡️ Admin Demo</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="public-main auth-main">
+      <div class="auth-page-container" id="pageContent">
+        <!-- Dynamic auth content injected by app.js -->
+      </div>
+      <footer class="public-footer">
+        <div class="footer-bottom-bar" style="justify-content:center;border-top:0">
+          <span>© 2026 Campus Challenge Arena · Secure Collegiate Authentication</span>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow">ARENA ACTION</p>
+          <h2 id="modalTitle">Quick action</h2>
+        </div>
+        <button class="icon-btn" id="closeModal" aria-label="Close modal">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="js/app.js?v=20261020_04"></script>
+</body>
+</html>
+
+
